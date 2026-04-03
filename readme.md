@@ -56,31 +56,31 @@ Each section below includes:
 ## 🖥️ Single-Threaded Server
 
 ### Server
-![Single Server](screenshots/singlethreadedServer.png)
+![Single Server](Screenshots/singlethreadedServer.png)
 
 ### Client
-![Single Client](screenshots/singlethreadedClient.png)
+![Single Client](Screenshots/singlethreadedClient.png)
 
 ### JMeter
-![Single JMeter](screenshots/singlethreadedJMeter.png)
+![Single JMeter](Screenshots/singlethreadedJMeter.png)
 
 
 ## 🖥️ Multi-Threaded Server
 
 ### Server
-![Multi Server](screenshots/multithreadedServer.png)
+![Multi Server](Screenshots/multithreadedServer.png)
 
 ### Client
-![Multi Client](screenshots/multithreadedClient.png)
+![Multi Client](Screenshots/multithreadedClient.png)
 
 ### JMeter
-![Multi JMeter](screenshots/multithreadedJMeter.png)
+![Multi JMeter](Screenshots/multithreadedJMeter.png)
 
 
 ## 🖥️ Thread Pool Server
 
 ### JMeter
-![Thread Pool JMeter](screenshots/threadPoolJMeter.png)
+![Thread Pool JMeter](Screenshots/threadPoolJMeter.png)
 
 
 ## 📊 Observations (JMeter Results)
