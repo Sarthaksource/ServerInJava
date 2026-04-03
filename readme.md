@@ -80,7 +80,7 @@ Each section below includes:
 ## 🖥️ Thread Pool Server
 
 ### JMeter
-![Thread Pool JMeter](Screenshots/threadPoolJMeter.png)
+![Thread Pool JMeter](Screenshots/threadpoolJMeter.png)
 
 
 ## 📊 Observations (JMeter Results)
